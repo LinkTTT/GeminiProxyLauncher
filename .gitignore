@@ -1,0 +1,8 @@
+*.log
+*.json
+*.lnk
+*.zip
+*.bak
+.env
+.vscode/
+.DS_Store

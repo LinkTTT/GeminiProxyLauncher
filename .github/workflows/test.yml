@@ -1,0 +1,11 @@
+name: Windows
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  flags:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: .\tests\Test.ps1
+        shell: powershell
