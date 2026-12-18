@@ -1,3 +1,6 @@
-Gemini Windows 桌面版开 TUN 才能登录？我这台卡在授权码交换。开启内置代理解析后，关掉 TUN，冷启动约 4 秒恢复登录。
+不开 TUN，Gemini Windows 桌面版也能走系统代理登录了！
 
-配置同步会重置开关，我写了 Gemini Proxy Launcher，启动前自动检查，支持回退。实测 1.28.1。
+翻客户端代码时，我发现它内置了系统代理解析功能，但我这台机器上的开关是关着的。打开后实测，1.28.1 冷启动约 4 秒就恢复了登录。
+
+云端同步会重置开关，我把自动开启它的启动器开源了 👇
+https://github.com/LinkTTT/GeminiProxyLauncher
